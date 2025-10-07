@@ -1,0 +1,123 @@
+[05:55:58] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.8+9-LTS; Eclipse Adoptium Temurin-21.0.8+9) on Linux 6.10.14-linuxkit (aarch64)
+[05:55:58] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.9-58-main@e9fa3a7 (2025-10-07T04:19:41Z) for Minecraft 1.21.9
+[05:55:58] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[05:55:58] [ServerMain/INFO]: [PluginInitializerManager] Initialized 0 plugins
+[05:55:58] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Remapping server...
+[05:56:01] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[05:56:01] [ServerMain/INFO]: Found new data pack file/bukkit, loading it automatically
+[05:56:01] [ServerMain/INFO]: Found new data pack paper, loading it automatically
+[05:56:02] [ServerMain/INFO]: No existing world data, creating new world
+[05:56:02] [ServerMain/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[05:56:02] [ServerMain/INFO]: Loaded 1461 recipes
+[05:56:02] [ServerMain/INFO]: Loaded 1574 advancements
+[05:56:02] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[05:56:02] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 193.9ms
+[05:56:02] [Paper Plugin Remapper Thread - 1/INFO]: [ReobfServer] Done remapping server in 4291ms.
+[05:56:02] [Server thread/INFO]: Starting minecraft server version 1.21.9
+[05:56:02] [Server thread/INFO]: Loading properties
+[05:56:02] [Server thread/INFO]: This server is running Paper version 1.21.9-58-main@e9fa3a7 (2025-10-07T04:19:41Z) (Implementing API version 1.21.9-R0.1-SNAPSHOT)
+[05:56:02] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[05:56:02] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[05:56:02] [Server thread/INFO]: Using 4 threads for Netty based IO
+[05:56:04] [Server thread/INFO]: [MoonriseCommon] Paper is using 2 worker threads, 1 I/O threads
+[05:56:04] [Server thread/INFO]: Default game type: SURVIVAL
+[05:56:04] [Server thread/INFO]: Generating keypair
+[05:56:04] [Server thread/INFO]: Starting Minecraft server on *:25565
+[05:56:04] [Server thread/INFO]: Using epoll channel type
+[05:56:04] [Server thread/INFO]: Paper: Using libdeflate (Linux aarch64) compression from Velocity.
+[05:56:04] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux aarch64) cipher from Velocity.
+[05:56:04] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[05:56:04] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[05:56:04] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[05:56:04] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[05:56:04] [Server thread/INFO]: Preparing level "world"
+[05:56:04] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[05:56:04] [Server thread/INFO]: Selecting spawn point for world 'minecraft:overworld'...
+[05:56:06] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[05:56:06] [Server thread/INFO]: Selecting spawn point for world 'minecraft:the_nether'...
+[05:56:06] [Server thread/WARN]: Failed to parse level-type default, defaulting to minecraft:normal
+[05:56:06] [Server thread/INFO]: Selecting spawn point for world 'minecraft:the_end'...
+[05:56:07] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[05:56:07] [Server thread/INFO]: Preparing spawn area: 100%
+[05:56:07] [Server thread/INFO]: Prepared spawn area in 2264 ms
+[05:56:07] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[05:56:07] [Server thread/INFO]: Preparing spawn area: 100%
+[05:56:07] [Server thread/INFO]: Prepared spawn area in 426 ms
+[05:56:07] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[05:56:07] [Server thread/INFO]: Preparing spawn area: 100%
+[05:56:07] [Server thread/INFO]: Prepared spawn area in 152 ms
+[05:56:07] [Server thread/INFO]: Done preparing level "world" (2.597s)
+[05:56:07] [Server thread/INFO]: [spark] Starting background profiler...
+[05:56:07] [Server thread/INFO]: Running delayed init tasks
+[05:56:07] [Server thread/INFO]: Done (9.473s)! For help, type "help"
+[05:58:29] [User Authenticator #0/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[05:58:38] [Server thread/INFO]: nees joined the game
+[05:58:38] [Server thread/INFO]: nees[/192.168.65.1:36297] logged in with entity id 106 at ([world]69.5, 69.0, -291.5)
+[05:59:31] [Server thread/WARN]: [ca.spottedleaf.moonrise.patches.chunk_system.level.entity.EntityLookup] Refusing to add removed entity: Chicken['Chicken'/756, uuid='fb1675c8-a2da-419c-972a-88dc28a2d068', l='ServerLevel[world]', x=348.00, y=93.00, z=-543.00, cpos=[21, -34], tl=0, v=false, removed=DISCARDED]
+[06:00:31] [Server thread/INFO]: nees has made the advancement [Best Friends Forever]
+[06:04:55] [Server thread/INFO]: nees has made the advancement [Stone Age]
+[06:05:07] [Server thread/INFO]: nees has made the advancement [Getting an Upgrade]
+[06:07:08] [Server thread/INFO]: nees has made the advancement [Acquire Hardware]
+[06:07:17] [Server thread/INFO]: nees has made the advancement [Isn't It Iron Pick]
+[06:14:32] [Server thread/INFO]: nees has made the advancement [Monster Hunter]
+[06:26:03] [Server thread/INFO]: nees has made the advancement [Not Today, Thank You]
+[06:45:51] [Server thread/INFO]: nees has made the advancement [A Seedy Place]
+[06:46:45] [Server thread/INFO]: nees has made the advancement [Sweet Dreams]
+[06:48:35] [Server thread/INFO]: nees has made the advancement [The Parrots and the Bats]
+[06:48:51] [Server thread/INFO]: nees was blown up by Creeper
+[07:04:41] [Server thread/INFO]: nees was slain by Zombie
+[07:05:07] [Server thread/INFO]: nees was slain by Zombie
+[07:05:21] [Server thread/INFO]: nees was slain by Zombie
+[07:06:36] [Server thread/INFO]: nees fell from a high place
+[07:14:37] [Server thread/INFO]: nees lost connection: Disconnected
+[07:14:37] [Server thread/INFO]: nees left the game
+[07:14:55] [User Authenticator #1/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[07:14:55] [Server thread/INFO]: nees joined the game
+[07:14:55] [Server thread/INFO]: nees[/192.168.65.1:63381] logged in with entity id 9214 at ([world]138.18620102293235, 93.0, -786.4188192113096)
+[07:15:11] [Server thread/INFO]: nees lost connection: Disconnected
+[07:15:11] [Server thread/INFO]: nees left the game
+[07:16:00] [User Authenticator #2/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[07:16:00] [Server thread/INFO]: nees joined the game
+[07:16:00] [Server thread/INFO]: nees[/192.168.65.1:44886] logged in with entity id 9529 at ([world]143.49147455343189, 97.0, -766.794430388918)
+[07:17:33] [Server thread/INFO]: nees lost connection: Disconnected
+[07:17:33] [Server thread/INFO]: nees left the game
+[07:17:55] [User Authenticator #3/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[07:17:55] [Server thread/INFO]: nees joined the game
+[07:17:55] [Server thread/INFO]: nees[/192.168.65.1:44524] logged in with entity id 9975 at ([world]192.5, 88.0, -814.5)
+[07:18:21] [Server thread/INFO]: nees lost connection: Disconnected
+[07:18:21] [Server thread/INFO]: nees left the game
+[08:17:41] [User Authenticator #4/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[08:17:41] [Server thread/INFO]: nees joined the game
+[08:17:41] [Server thread/INFO]: nees[/172.67.221.49:45092] logged in with entity id 10314 at ([world]214.88239264593128, 91.0, -765.6622913366326)
+[08:18:43] [Server thread/INFO]: nees lost connection: Disconnected
+[08:18:43] [Server thread/INFO]: nees left the game
+[08:29:29] [User Authenticator #5/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[08:29:29] [Server thread/INFO]: nees joined the game
+[08:29:29] [Server thread/INFO]: nees[/192.168.65.1:50792] logged in with entity id 10629 at ([world]227.5, 93.0, -792.5)
+[08:49:11] [Server thread/INFO]: nees has made the advancement [What a Deal!]
+[09:03:16] [Server thread/INFO]: nees was slain by Zombie
+[09:16:05] [Server thread/INFO]: nees lost connection: Disconnected
+[09:16:05] [Server thread/INFO]: nees left the game
+[09:16:07] [User Authenticator #6/INFO]: UUID of player nees is 8b38e3e8-fa31-3b36-a86d-e4e56561e1d8
+[09:16:07] [Server thread/INFO]: nees joined the game
+[09:16:07] [Server thread/INFO]: nees[/192.168.65.1:42001] logged in with entity id 17773 at ([world]-279.7149685678554, 89.0, -885.6028342714757)
+[09:29:15] [Server thread/INFO]: nees has made the advancement [Take Aim]
+[09:31:44] [Server thread/INFO]: nees fell from a high place
+[09:44:15] [Server thread/INFO]: Villager Villager['Villager'/22620, uuid='eb0da3d8-9ba9-460f-b68f-cfb49ed0c5b2', l='ServerLevel[world]', x=-196.51, y=96.00, z=-898.45, cpos=[-13, -57], tl=1147, v=true] died, message: 'Villager was slain by Zombie'
+[09:50:12] [Server thread/INFO]: nees was slain by Zombie
+[09:50:59] [Server thread/INFO]: nees was shot by Skeleton
+[10:06:29] [Server thread/INFO]: nees has made the advancement [Ice Bucket Challenge]
+[10:11:11] [Server thread/INFO]: Villager Villager['Nitwit'/22578, uuid='25ef48c8-f464-4e55-b6e1-f3e85100e579', l='ServerLevel[world]', x=-249.54, y=88.00, z=-854.78, cpos=[-16, -54], tl=29195, v=true] died, message: 'Nitwit was slain by Zombie'
+[10:14:09] [Server thread/INFO]: nees has made the advancement [Fishy Business]
+[10:34:36] [Server thread/INFO]: nees was blown up by Creeper
+[10:38:43] [Server thread/INFO]: Villager Villager['Butcher'/22582, uuid='62253393-32a0-44c2-a4ae-e0c64eacfe6d', l='ServerLevel[world]', x=-229.90, y=92.56, z=-867.69, cpos=[-15, -55], tl=61948, v=true] died, message: 'Butcher was slain by Zombie'
+[10:43:41] [Server thread/INFO]: nees fell from a high place
+[10:45:25] [Server thread/INFO]: nees hit the ground too hard
+[10:47:21] [Server thread/INFO]: nees fell from a high place
+[10:55:05] [Server thread/INFO]: nees fell from a high place
+[10:56:33] [Server thread/INFO]: nees was slain by Zombie
+[11:06:13] [Server thread/INFO]: nees was burned to a crisp while fighting Zombie
+[11:13:15] [Server thread/INFO]: nees was shot by Skeleton
+[11:16:31] [Server thread/INFO]: nees was impaled on a stalagmite
+[11:16:44] [Server thread/INFO]: nees lost connection: Disconnected
+[11:16:44] [Server thread/INFO]: nees left the game

@@ -1,0 +1,26 @@
+services:
+  minecraft:
+    image: itzg/minecraft-server:latest
+    container_name: minecraft
+    environment:
+      EULA: "TRUE"                 # Accept EULA automatically
+      TYPE: "PAPER"                # PaperMC = performance + plugins
+      VERSION: "1.21.9"            # Latest Minecraft version
+      ONLINE_MODE: "false"         # Disable Mojang auth (no internet needed)
+      ALLOW_FLIGHT: "true"
+      DIFFICULTY: "normal"
+      MOTD: "Offline LAN Minecraft Server"
+      LEVEL_TYPE: "DEFAULT"        # Full world generation (villages, caves, etc.)
+      SPAWN_ANIMALS: "true"
+      SPAWN_MONSTERS: "true"
+      SPAWN_NPCS: "true"
+      ENABLE_COMMAND_BLOCK: "true"
+      ENABLE_RCON: "false"
+      VIEW_DISTANCE: 10
+    ports:
+      - "25565:25565"              # LAN port
+    volumes:
+      - ./data:/data               # Persist world/configs locally
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
